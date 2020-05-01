@@ -8,3 +8,5 @@ So I marked out a rough idea of what the terrain will be like and in the process
 Everything happened and the grey box is 80% complete it only needs the church and the wizard tower. Due to map length limitations I have altered the map of the level to be more square thus fitting within the 4000X,Y limitations. Work to be done in the future is: finish grey box, add text boxes, add ending to level, texture, lighting, done. 
 <a href="https://imgur.com/a/H3rNpvQ"><img src="https://i.imgur.com/EUwlGHm.jpg" title="source: imgur.com" /></a>
 
+# 4/30/2020 Video Update
+Here lies the a in-progress video walk through of the map in the condition specified by the previous post. https://youtu.be/fXjsQ1C5k2k
