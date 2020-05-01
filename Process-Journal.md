@@ -3,3 +3,6 @@ Inspired by some of the creative decisions in DOOM I want to focus on creating i
 
 # 4/21/2020 Map Iteration 1.0
 So I marked out a rough idea of what the terrain will be like and in the process made the decision to make it open world in a way that quake maps often aren't, I really like the idea, and am thinking about using secret text boxes to give the player dialog from NPC's in the style of bloddbourne like walking up next top a window and getting a small text message giving you a hint where to go next, as early as Beta people were making custom minecraft story maps very similar to this using rudimentary tools to make something un-intended. Link to Early map version [HERE](https://github.com/379146/Deem_1P_Quake/wiki/2D-Top-Down-Map)
+
+# 4/30/2020 Map Iteration 2.0
+Everything happened and the grey box is 80% complete it only needs the church and the wizard tower. Due to map length limitations I have altered the map of the level to be more square thus fitting within the 4000X,Y limitations. Work to be done in the future is: finish grey box, add text boxes, add ending to level, texture, lighting, done. 
