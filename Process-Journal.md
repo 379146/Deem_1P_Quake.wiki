@@ -10,3 +10,7 @@ Everything happened and the grey box is 80% complete it only needs the church an
 
 # 4/30/2020 Video Update
 Here lies the a in-progress video walk through of the map in the condition specified by the previous post. https://youtu.be/fXjsQ1C5k2k
+
+# 5/07/2020 Video Update on Encounter Design
+I made a Brief video talking about my design philosophy for Monster Encounters 
+https://youtu.be/cWsGDJMvK-c
